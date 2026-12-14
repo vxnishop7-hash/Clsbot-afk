@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "CelesticSmp-BAVR.aternos.me",
-    "port": 25565,
+    "ip": "CelestialSmp-Dkd5.aternos.me",
+    "port": 40783,
     "version": "1.20.1",
     "try-creative": false
   },
